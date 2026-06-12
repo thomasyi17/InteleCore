@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "playwright>=1.60.0",
     "python-gdcm>=3.2.6",
     "requests>=2.34.2",
 ]
